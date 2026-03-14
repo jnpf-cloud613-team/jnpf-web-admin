@@ -1,0 +1,33 @@
+import { withInstall } from '@jnpf/utils';
+
+import allUserSelectModal from './src/AllUserSelectModal.vue';
+import batchOperate from './src/BatchOperate.vue';
+import billRuleModal from './src/BillRuleModal.vue';
+import extraConfigModal from './src/ConvertModal/ExtraConfigModal.vue';
+import convertModal from './src/ConvertModal/index.vue';
+import dataSetModal from './src/DataSetModal/index.vue';
+import exportModal from './src/ExportModal.vue';
+import importModal from './src/ImportModal.vue';
+import interfaceModal from './src/InterfaceModal.vue';
+import msgModal from './src/MsgModal.vue';
+import previewModal from './src/PreviewModal.vue';
+import queryUserSelect from './src/QueryUserSelect.vue';
+import queryUserSelectModal from './src/QueryUserSelectModal.vue';
+import superQueryModal from './src/SuperQueryModal.vue';
+import validatePopover from './src/ValidatePopover.vue';
+
+export const InterfaceModal = withInstall(interfaceModal);
+export const MsgModal = withInstall(msgModal);
+export const BatchOperate = withInstall(batchOperate);
+export const ExtraConfigModal = withInstall(extraConfigModal);
+export const DataSetModal = withInstall(dataSetModal);
+export const ConvertModal = withInstall(convertModal);
+export const ValidatePopover = withInstall(validatePopover);
+export const BillRuleModal = withInstall(billRuleModal);
+export const PreviewModal = withInstall(previewModal);
+export const ImportModal = withInstall(importModal);
+export const ExportModal = withInstall(exportModal);
+export const AllUserSelectModal = withInstall(allUserSelectModal);
+export const QueryUserSelectModal = withInstall(queryUserSelectModal);
+export const SuperQueryModal = withInstall(superQueryModal);
+export const QueryUserSelect = withInstall(queryUserSelect);
